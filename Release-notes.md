@@ -18,3 +18,6 @@ Topic selection screen
 Admin screen
 1. Changed the admin layout to use full screen width in laptop
    
+Pending changes
+1. Login to be included for admin screen
+2. Admin should be able to filter statistics based on sessions
