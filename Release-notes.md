@@ -1,6 +1,6 @@
 **Jan 4, 2020**
 
-_New additions_
+`_New additions_`
 
 Chat Screen
 1.  When the user is directly sent a a topic/subtopic URL, they should be redirected to the chat interface after login (they won't be able to choose a topic).
@@ -8,7 +8,7 @@ Chat Screen
 Admin screen
 1.Admin now uses the same topic/subtopic selection screen as used by the user
 
-_Bug Fixes_
+`_Bug Fixes_`
 
 Topic selection screen
 
@@ -18,6 +18,6 @@ Topic selection screen
 Admin screen
 1. Changed the admin layout to use full screen width in laptop
    
-Pending changes
+`_Pending changes_`
 1. Login to be included for admin screen
 2. Admin should be able to filter statistics based on sessions
