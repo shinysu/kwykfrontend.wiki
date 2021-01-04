@@ -7,6 +7,7 @@ Chat Screen
 
 Admin screen
 1.Admin now uses the same topic/subtopic selection screen as used by the user
+2. Included login for admin.
 
 `_Bug Fixes_`
 
@@ -19,5 +20,4 @@ Admin screen
 1. Changed the admin layout to use full screen width in laptop
    
 `_Pending changes_`
-1. Login to be included for admin screen
-2. Admin should be able to filter statistics based on sessions
+1. Admin should be able to filter statistics based on sessions
