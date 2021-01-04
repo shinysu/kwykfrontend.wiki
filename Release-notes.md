@@ -7,7 +7,8 @@ Chat Screen
 
 Admin screen
 
-1.Admin now uses the same topic/subtopic selection screen as used by the user
+1. Admin now uses the same topic/subtopic selection screen as used by the user
+
 2. Included login for admin.
 
 `_Bug Fixes_`
@@ -15,6 +16,7 @@ Admin screen
 Topic selection screen
 
 1. Buttons are sized by topic name lengths to avoid truncation of topics/subtopics
+
 2. Topic and Subtopic names are changed to mixed case
 
 Admin screen
@@ -22,4 +24,5 @@ Admin screen
 1. Changed the admin layout to use full screen width in laptop
    
 `_Pending changes_`
+
 1. Admin should be able to filter statistics based on sessions
