@@ -4,7 +4,9 @@
 
 Admin screen
 
-1. Admin can now autogenerate test link by choosing a topic, subtopic, session(optional).
+1. Admin can now autogenerate test link by choosing a topic, subtopic, session(optional). 
+
+2. The test link can be copied to clipboard using the copy button in admin-page2.
 
 Chat Screen
 
