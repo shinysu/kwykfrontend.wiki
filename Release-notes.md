@@ -8,6 +8,8 @@ Admin screen
 
 2. The test link can be copied to clipboard using the copy button in admin-page2.
 
+3. Admin can filter the statics based on session
+
 Chat Screen
 
 1. Reduced the darkness of send, ? and skip button
