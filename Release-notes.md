@@ -1,3 +1,17 @@
+**Jan 14, 2020**
+
+1. Changed the url to [https://kwyk.buildskills.in/](https://kwyk.buildskills.in/). Admin url will be [https://kwyk.buildskills.in/#/admin](https://kwyk.buildskills.in/#/admin)
+
+Admin screen
+
+1. Admin can now autogenerate test link by choosing a topic, subtopic, session(optional).
+
+Chat Screen
+
+1. Reduced the darkness of send, ? and skip button
+
+
+
 **Jan 4, 2020**
 
 `_New additions_`
