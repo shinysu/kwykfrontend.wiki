@@ -14,4 +14,5 @@ Please SingIn using your email id and password.
 
 * The test link will be displayed. Click on the **Copy** button to copy the link to clipboard
 
+<img src='https://github.com/shinysu/kwykfrontend/blob/gh-pages/test%20link.png' width=400>
 
