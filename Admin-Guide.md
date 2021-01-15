@@ -47,3 +47,11 @@ You will have two views to choose from
 2. **View by responses** - shows the number of users who attempted each term.
 
 <img src='https://github.com/shinysu/kwykfrontend/blob/gh-pages/viewoptions.png' width=700>
+
+
+### Logout
+
+Logout using the **Logout** button on the header of the page
+
+<img src='https://github.com/shinysu/kwykfrontend/blob/gh-pages/admin_logout.png' width=700>
+
