@@ -49,6 +49,8 @@ You will have two views to choose from
 <img src='https://github.com/shinysu/kwykfrontend/blob/gh-pages/viewoptions.png' width=700>
 
 
+
+
 ### Logout
 
 Logout using the **Logout** button on the header of the page
