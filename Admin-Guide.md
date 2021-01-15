@@ -38,8 +38,12 @@ Click on the Insights tab
 
 <img src='https://github.com/shinysu/kwykfrontend/blob/gh-pages/insights.png' width=500>
 
+
+
 You will have two views to choose from
 
 1. **View by Users** - shows the terms attempted/not attempted by each user
 
 2. **View by responses** - shows the number of users who attempted each term.
+
+<img src='https://github.com/shinysu/kwykfrontend/blob/gh-pages/viewoptions.png' width=700>
