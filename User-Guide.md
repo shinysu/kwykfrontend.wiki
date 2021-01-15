@@ -19,3 +19,8 @@ Visit the link provided to you for the test.
 
 <img src='https://github.com/shinysu/kwykfrontend/blob/gh-pages/chat-interface.png' width=400>
 
+### Retry Skipped Questions
+
+After completing the tests, you will be shown the statistics including number of questions attempted, number of questions skipped. 
+You can choose to retry the skipped questions if you prefer.
+
