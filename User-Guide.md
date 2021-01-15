@@ -41,3 +41,10 @@ You will be able to view
 We would like to hear about your experience taking the test. Please give your feedback using the **Feedback** option.
 
 <img src='https://github.com/shinysu/kwykfrontend/blob/gh-pages/Feedback.png' width=400>
+
+
+### Logout
+
+Click on the **Logout** button in the header to logout of the test
+
+<img src='https://github.com/shinysu/kwykfrontend/blob/gh-pages/user_logout.png' width=700>
