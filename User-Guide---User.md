@@ -1,0 +1,14 @@
+## How to take the test?
+
+Visit the link provided to you for the test. 
+
+### SignIn/SignUp
+
+New users will have to register themselves using their email id. 
+
+Existing users will need to sign in using their email id and password before taking the test.
+
+
+### The test interface
+
+You will be given a term (a word or a phrase). You need to enter as many terms as possible that come to you mind (related to the given term) in the textbook given. Separate multiple terms with commas. Press enter or 
