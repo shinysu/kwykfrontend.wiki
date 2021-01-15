@@ -11,4 +11,10 @@ Existing users will need to sign in using their email id and password before tak
 
 ### The test interface
 
-You will be given a term (a word or a phrase). You need to enter as many terms as possible that come to you mind (related to the given term) in the textbook given. Separate multiple terms with commas. Press enter or 
+You will be given a term (a word or a phrase). You need to enter as many terms as possible that come to you mind (related to the given term). Separate multiple terms with commas. Press enter or the send button to submit your answers
+
+Use the **'?'** button to show you hints about the term. 
+
+To skip a term and go to the next one, use the **'Skip'** button.
+
+
