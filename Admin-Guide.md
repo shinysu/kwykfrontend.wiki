@@ -14,5 +14,28 @@ Please SingIn using your email id and password.
 
 * The test link will be displayed. Click on the **Copy** button to copy the link to clipboard
 
-<img src='https://github.com/shinysu/kwykfrontend/blob/gh-pages/test%20link.png' width=400>
+<img src='https://github.com/shinysu/kwykfrontend/blob/gh-pages/test%20link.png' width=700>
+
+### View Statistics and Insights on a test
+
+* Choose the topic, subtopic and the session for which you need to get the statistics.
+
+* Click on **'View Statistics'** button
+
+**Common User Responses**
+
+Shows a word cloud with the responses from different users for the topic. The font size of the words corresponds to the count of the response.
+
+**Key terms with least response**
+
+Shows the terms with least response
+
+**Key terms with most skips**
+
+Shows the terms that were skipped by most users and the number of users who skipped the term
+
+**Key terms attempted by users**
+
+Shows the statistics of how many users attempted < 25% of the terms, 25 - 50% of terms, 51 - 75% of the terms, 76 - 99% of terms and 100% terms. Hover the mouse over the bar to see the user names.
+
 
