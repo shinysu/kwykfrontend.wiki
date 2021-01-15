@@ -18,3 +18,4 @@ Use the **'?'** button to show you hints about the term.
 To skip a term and go to the next one, use the **'Skip'** button.
 
 
+![chat interface](https://github.com/shinysu/kwykfrontend/blob/gh-pages/chat-interface.png =50*)
