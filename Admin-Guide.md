@@ -1,10 +1,10 @@
-### SignIn/SignUp
+## SignIn/SignUp
 
 You will need admin rights to visit the admin page [https://kwyk.buildskills.in/#/admin](https://kwyk.buildskills.in/#/admin).
 
 Please SingIn using your email id and password.
 
-### Create a test link
+## Create a test link
 
 * Choose the topic for which you need to create the test link
 
@@ -16,7 +16,7 @@ Please SingIn using your email id and password.
 
 <img src='https://github.com/shinysu/kwykfrontend/blob/gh-pages/test%20link.png' width=700>
 
-### View **Statistics** and **Insights** on a test
+## View **Statistics** and **Insights** on a test
 
 * Choose the topic, subtopic and the session for which you need to get the statistics.
 
@@ -32,7 +32,7 @@ Please SingIn using your email id and password.
 
 **Key terms attempted by users** - Shows the statistics of how many users attempted < 25% of the terms, 25 - 50% of terms, 51 - 75% of the terms, 76 - 99% of terms and 100% terms. Hover the mouse over the bar to see the user names.
 
-### View Insights
+## View Insights
 
 Click on the Insights tab
 
@@ -51,7 +51,7 @@ You will have two views to choose from
 
 
 
-### Logout
+## Logout
 
 Logout using the **Logout** button on the header of the page
 
