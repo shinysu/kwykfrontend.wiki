@@ -16,26 +16,30 @@ Please SingIn using your email id and password.
 
 <img src='https://github.com/shinysu/kwykfrontend/blob/gh-pages/test%20link.png' width=700>
 
-### View Statistics and Insights on a test
+### View **Statistics** and **Insights** on a test
 
 * Choose the topic, subtopic and the session for which you need to get the statistics.
 
 * Click on **'View Statistics'** button
 
-**Common User Responses**
+* You will be able to view the statistics of the corresponding test
 
-Shows a word cloud with the responses from different users for the topic. The font size of the words corresponds to the count of the response.
+**Common User Responses** - Shows a word cloud with the responses from different users for the topic. The font size of the words corresponds to the count of the response.
 
-**Key terms with least response**
+**Key terms with least response** - Shows the terms with least response
 
-Shows the terms with least response
+**Key terms with most skips** - Shows the terms that were skipped by most users and the number of users who skipped the term
 
-**Key terms with most skips**
+**Key terms attempted by users** - Shows the statistics of how many users attempted < 25% of the terms, 25 - 50% of terms, 51 - 75% of the terms, 76 - 99% of terms and 100% terms. Hover the mouse over the bar to see the user names.
 
-Shows the terms that were skipped by most users and the number of users who skipped the term
+### View Insights
 
-**Key terms attempted by users**
+Click on the Insights tab
 
-Shows the statistics of how many users attempted < 25% of the terms, 25 - 50% of terms, 51 - 75% of the terms, 76 - 99% of terms and 100% terms. Hover the mouse over the bar to see the user names.
+<img src='https://github.com/shinysu/kwykfrontend/blob/gh-pages/insights.png' width=500>
 
+You will have two views to choose from
 
+1. **View by Users** - shows the terms attempted/not attempted by each user
+
+2. **View by responses** - shows the number of users who attempted each term.
