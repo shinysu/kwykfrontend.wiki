@@ -8,6 +8,12 @@
 
 4. In the user statistics page, number of terms attempted and skipped by the user were earlier stored using session data. This is now changed to retrieve the attempted and skipped count from the user_words table. This count will be determined for the user attempts within the time delta of one day. 
 
+5. Removed session name  from all pages
+
+6. Moved Feedback from user stats screen to menu drop down (in the header).
+
+7. If the user finishes the test by attempting all the terms, he will be redirected to the 'Responses and Explanation' (word cloud) screen instead of showing the attempts, skips and other stats 
+
 ***
 
 **Jan 14, 2021**
