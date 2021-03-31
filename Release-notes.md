@@ -1,6 +1,6 @@
  **March 31, 2021**
 
-1. Changed the url to [http://pyskills.com/](http://pyskills.com/). Admin url is [http://pyskills.com/#/admin](http://pyskills.com/#/admin). This will redirect the user to Python test after logging in.
+1. Changed the url to [http://pyskills.com/](http://pyskills.com/). Admin url is [http://pyskills.com/#/admin](http://pyskills.com/#/admin). This will redirect the user directly to the Python test after logging in.
 
 2. Changed the title of the app as 'PySkills' and tagline 'Improve your Python skills'.
 
