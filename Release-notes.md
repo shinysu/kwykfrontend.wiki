@@ -1,4 +1,8 @@
-**Jan 14, 2020**
+** March 31, 2021 **
+
+***
+
+**Jan 14, 2021**
 
 1. Changed the url to [https://kwyk.buildskills.in/](https://kwyk.buildskills.in/). Admin url will be [https://kwyk.buildskills.in/#/admin](https://kwyk.buildskills.in/#/admin)
 
@@ -18,7 +22,7 @@ Chat Screen
 ***
 
 
-**Jan 4, 2020**
+**Jan 4, 2021**
 
 `_New additions_`
 
