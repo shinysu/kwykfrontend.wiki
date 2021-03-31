@@ -1,5 +1,13 @@
  **March 31, 2021**
 
+1. Changed the url to [http://pyskills.com/](http://pyskills.com/). Admin url is [http://pyskills.com/#/admin](http://pyskills.com/#/admin). This will redirect the user to Python test after logging in.
+
+2. Changed the title of the app as 'PySkills' and tagline 'Improve your Python skills'.
+
+3. Included explanation/tutorial of all terms in the 'Explanations' tab of 'Responses and Explanations' page. This uses tinyMCE editor to display the explanations from the sub_topics table. Two new fields are added to the existing tables; one (sub_topic_explaination) in sub_topics table and the other (explanation) in the sub_topics_data table to store the explanations/tutorial of the terms.
+
+4. In the user statistics page, number of terms attempted and skipped by the user were earlier stored using session data. This is now changed to retrieve the attempted and skipped count from the user_words table. This count will be determined for the user attempts within the time delta of one day. 
+
 ***
 
 **Jan 14, 2021**
