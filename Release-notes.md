@@ -14,6 +14,8 @@
 
 7. If the user finishes the test by attempting all the terms, he will be redirected to the 'Responses and Explanation' (word cloud) screen instead of showing the attempts, skips and other stats 
 
+8. In admin screen, removed the section for 'topics'. The admin will now be shown subtopics for Python. He can choose a subtopic and a session for which the test link will be generated.
+
 ***
 
 **Jan 14, 2021**
