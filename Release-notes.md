@@ -1,4 +1,17 @@
- **March 31, 2021**
+ **June 04, 2021**
+
+1. Included a 'Skip All' button in the chatbot that skips the remaining terms during the test.
+
+2. Changed the feedback process to include an acknowledgment for the feedback. After the user submits their feedback, they will be shown a 'Thank you' screen. The user can click the home button in the screen to exit the session and go to home page.
+
+3. Reduced the tag cloud in User - Popular responses screen to 20 words. Also increased the font size of the tag cloud. Also reduced the tag cloud in admin - common user responses.
+
+4. In admin - Insights screen, included legend for each colour code in both views (view by users and view by responses). 
+
+5. In admin - Insights screen, changed the table header for 'view by responses' from actual numbers to range of percentage.
+
+
+**March 31, 2021**
 
 1. Changed the url to [http://pyskills.com/](http://pyskills.com/). Admin url is [http://pyskills.com/#/admin](http://pyskills.com/#/admin). This will redirect the user directly to the Python test after logging in.
 
