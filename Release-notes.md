@@ -8,7 +8,7 @@
 
 4. In admin - Insights screen, included legend for each colour code in both views (view by users and view by responses). 
 
-5. In admin - Insights screen, changed the table header for 'view by responses' from actual numbers to range of percentage.
+5. In admin - Insights screen, changed the table header for 'view by responses' from actual numbers to percentage.
 
 
 **March 31, 2021**
