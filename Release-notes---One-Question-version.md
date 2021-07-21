@@ -2,7 +2,7 @@
 
 1. Removed 'skip' button from the chat screen
 
-2.Changed the tag line as 'Find and improve your Knowledge Score of <topic>'
+2. Changed the tag line as 'Find and improve your Knowledge Score of <topic>'
 
 3. Included header for word cloud
 
