@@ -1,6 +1,6 @@
  **August 03, 2021**
 
-1. Changed the title of the product as "build your skills in <topic>". There will be no tagline.
+1. Changed the title of the product as "Build your skills in _`topic`_". There will be no tagline.
 
 2. Changed the reset password logic. User will now be sent an email with the link to reset their password. The user can click on the link to reset.
 
