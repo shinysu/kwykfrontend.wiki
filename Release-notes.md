@@ -2,7 +2,13 @@
 
 1. Changed the title of the product as "build your skills in <topic>". There will be no tagline.
 
-2. 
+2. Changed the reset password logic. User will now be sent an email with the link to reset their password. The user can click on the link to reset.
+
+3. In admin screen, 'Total number of users' will be displayed
+
+4. In admin screen  (Insights), usernames will be used instead of email.
+
+5. In the SignUp form, the user is requested to enter his full name instead of a username.
 
 
  **June 04, 2021**
