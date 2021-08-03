@@ -6,6 +6,8 @@
 
 3. Changed the reset password logic. User will now be sent an email with the link to reset their password. The user can click on the link to reset.
 
+4. Exit button in the 'view_responses' page redirects the user to the login page.
+
 
 **July 21, 2021**
 
