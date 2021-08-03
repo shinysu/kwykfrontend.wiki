@@ -1,6 +1,6 @@
 **August 3, 2021**
 
-1. Changed the title as 'Build your skills in <topic>'. There will be no tag line
+1. Changed the title as 'Build your skills in _`topic`_'. There will be no tag line
 
 2. Included the option for the user to login. A user can either login using his email id and use the app or 'Login as guest'.
 
