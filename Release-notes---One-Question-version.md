@@ -1,3 +1,12 @@
+**August 3, 2021**
+
+1. Changed the title as 'Build your skills in <topic>'. There will be no tag line
+
+2. Included the option for the user to login. A user can either login using his email id and use the app or 'Login as guest'.
+
+3. Changed the reset password logic. User will now be sent an email with the link to reset their password. The user can click on the link to reset.
+
+
 **July 21, 2021**
 
 1. Removed 'skip' button from the chat screen
