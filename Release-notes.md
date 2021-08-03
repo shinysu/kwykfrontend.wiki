@@ -1,3 +1,10 @@
+ **August 03, 2021**
+
+1. Changed the title of the product as "build your skills in <topic>". There will be no tagline.
+
+2. 
+
+
  **June 04, 2021**
 
 1. Included a 'Skip All' button in the chatbot that skips the remaining terms during the test.
